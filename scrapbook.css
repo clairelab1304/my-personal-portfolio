@@ -31,3 +31,12 @@ html,body{overflow-x:clip}.portrait-art .text-scrap{bottom:70px;left:-32px}.port
     grid-column: 1 / -1;
   }
 }
+
+.desk-logo {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 14px;
+}
